@@ -28,6 +28,4 @@ func main() {
 	
 	string='hello'
 
-	
-
 }
